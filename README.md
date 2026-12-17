@@ -9,8 +9,8 @@ Protótipo acadêmico em React Native, TypeScript e Expo para explorar uma plata
 
 ## Execução local
 ```bash
-git clone https://github.com/EArtus/Projeto_G2_DSII.git
-cd Projeto_G2_DSII
+git clone https://github.com/EArtus/recycling-app.git
+cd recycling-app
 npm install
 npx expo start
 ```
